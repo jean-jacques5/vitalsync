@@ -1,0 +1,19 @@
+# Dépendances Node.js - ne pas versionner, installées via npm install
+node_modules/
+
+# Fichiers d'environnement - contiennent des secrets, ne jamais commiter
+.env
+
+# Logs applicatifs - générés automatiquement, inutiles dans le repo
+*.log
+npm-debug.log*
+
+# Dossier de coverage des tests - généré automatiquement
+coverage/
+
+# Fichiers système Windows - inutiles pour le projet
+Thumbs.db
+desktop.ini
+
+# Fichiers système macOS
+.DS_Store
