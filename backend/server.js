@@ -1,6 +1,7 @@
 const express = require("express");
 const app = express();
-app.get("/health", (req, res) => {res.json({ status: "ok", timestamp: new Date() });
+app.get("/health", (req, res) => {
+  res.json({ status: "healthy", timestamp: new Date(), uptime: process.uptime() });
 });
 app.get("/api/activities", (req, res) => {
 res.json([]);
